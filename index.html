@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CAMILA — XV</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&amp;family=Archivo+Black&amp;family=Inter:wght@300;400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --charcoal: #121212;
+            --neon-pink: #ff007f;
+            --chrome: #e2e8f0;
+            --dark-gray: #1a1a1a;
+        }
+        body {
+            background-color: var(--charcoal);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .font-syne { font-family: 'Syne', sans-serif; }
+        .font-archivo { font-family: 'Archivo Black', sans-serif; }
+        .chrome-bg {
+            background: linear-gradient(135deg, #cbd5e1 0%, #f8fafc 25%, #94a3b8 50%, #f1f5f9 75%, #cbd5e1 100%);
+            background-attachment: fixed;
+        }
+        .text-outline {
+            -webkit-text-stroke: 1px var(--neon-pink);
+            color: transparent;
+        }
+        .text-overlap {
+            text-shadow: -10px 10px 0px var(--neon-pink);
+        }
+        .floating-img {
+            transition: transform 0.3s ease-out;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1rem;
+        }
+        .custom-cursor {
+            cursor: crosshair;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: inline-flex;
+            animation: marquee 25s linear infinite;
+            will-change: transform;
+        }
+        .marquee-track {
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+</style>
+</head>
+<body class="custom-cursor">
+<nav class="fixed top-0 w-full z-50 mix-blend-difference px-6 py-8 flex justify-between items-center">
+<div class="font-archivo text-2xl tracking-tighter text-white">CAMILA<span class="text-[var(--neon-pink)]">.</span>15</div>
+<div class="hidden md:flex gap-8 font-syne font-bold uppercase text-xs tracking-widest">
+<a class="hover:text-[var(--neon-pink)] transition-colors" href="#event">El Evento</a>
+<a class="hover:text-[var(--neon-pink)] transition-colors" href="#playlist">Música</a>
+<a class="hover:text-[var(--neon-pink)] transition-colors" href="#gallery">Galería</a>
+<a class="hover:text-[var(--neon-pink)] transition-colors" href="#contact">Confirmar</a>
+</div>
+<button class="material-symbols-outlined text-white md:hidden">menu</button>
+</nav>
+<section class="relative min-h-screen flex flex-col justify-center px-6 overflow-hidden">
+<div class="absolute -right-20 top-20 opacity-20 pointer-events-none">
+<h2 class="font-archivo text-[25vw] leading-none text-outline uppercase">QUINCE</h2>
+</div>
+<div class="relative z-10 editorial-grid">
+<div class="col-span-12 md:col-span-8">
+<h1 class="font-archivo text-7xl md:text-[12rem] leading-[0.8] uppercase tracking-tighter mb-4">
+                    CAMI<br/>
+<span class="text-[var(--neon-pink)]">LA</span>
+</h1>
+<p class="font-syne font-bold text-xl md:text-3xl uppercase tracking-widest mt-8 flex items-center gap-4">
+<span class="h-px w-20 bg-[var(--neon-pink)]"></span>
+                    Mis Quince Años
+                </p>
+<a class="inline-block mt-10 bg-[var(--neon-pink)] text-white font-archivo px-10 py-5 uppercase tracking-widest hover:bg-white hover:text-[var(--charcoal)] transition-all transform hover:-translate-y-1" href="#rsvp-form" target="_blank" rel="noopener"><!-- TODO: reemplazar por URL del Google Form -->
+                    Confirmar Asistencia
+                </a>
+</div>
+<div class="col-span-12 md:col-start-9 md:col-span-4 mt-12 md:mt-0 flex flex-col justify-end">
+<div class="relative w-full aspect-[3/4] bg-[var(--dark-gray)] overflow-hidden group">
+<img alt="Camila Hero" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOjLSnV5g2fM8Gh1_T2XJZeAlTeirmMNDPLPOe8IZZIqizaaS6-utym9c0B8cF_zq-BCP1RE9XAB-A-XIsD-BAMjXp43izqyWF_4oPxKh1pQbxn6qDPuj_cq2GtoS39dStSZXu6HX-Sy-8DGWcUfU8fddIoAS8n3BtVsMwLieJL5l_YUQDg3VdJpINnaKw4XlNLyGXr1E12DdDjX0Z_DgN8XqSrB_Mc7l6K5Hv6XEi56oh3K60RKwDWPPWx4L4GT58SKvW-GvXSl0"/>
+<div class="absolute inset-0 border-[12px] border-[var(--neon-pink)] mix-blend-overlay"></div>
+</div>
+<div class="mt-4 font-syne text-sm uppercase tracking-tighter text-right">
+                    Est. 2009 — Córdoba, AR
+                </div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 border-t border-b border-[var(--neon-pink)]/30 relative overflow-hidden" id="countdown">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<h2 class="font-archivo text-[20vw] leading-none text-outline uppercase text-center">19·08·26</h2>
+</div>
+<div class="max-w-6xl mx-auto relative z-10">
+<p class="font-syne font-bold uppercase tracking-[0.3em] text-xs text-[var(--neon-pink)] mb-6 text-center">Cuenta Regresiva</p>
+<h2 class="font-archivo text-3xl md:text-5xl uppercase text-center mb-12 tracking-tight">19 de Agosto, 2026</h2>
+<div class="grid grid-cols-4 gap-3 md:gap-8 text-center">
+<div class="border border-white/20 py-6 md:py-10 bg-[var(--dark-gray)]">
+<span class="font-archivo text-4xl md:text-7xl text-[var(--neon-pink)] block" id="cd-days">--</span>
+<span class="font-syne text-xs md:text-sm uppercase tracking-widest opacity-60 mt-2 block">Días</span>
+</div>
+<div class="border border-white/20 py-6 md:py-10 bg-[var(--dark-gray)]">
+<span class="font-archivo text-4xl md:text-7xl text-[var(--neon-pink)] block" id="cd-hours">--</span>
+<span class="font-syne text-xs md:text-sm uppercase tracking-widest opacity-60 mt-2 block">Horas</span>
+</div>
+<div class="border border-white/20 py-6 md:py-10 bg-[var(--dark-gray)]">
+<span class="font-archivo text-4xl md:text-7xl text-[var(--neon-pink)] block" id="cd-minutes">--</span>
+<span class="font-syne text-xs md:text-sm uppercase tracking-widest opacity-60 mt-2 block">Min</span>
+</div>
+<div class="border border-white/20 py-6 md:py-10 bg-[var(--dark-gray)]">
+<span class="font-archivo text-4xl md:text-7xl text-[var(--neon-pink)] block" id="cd-seconds">--</span>
+<span class="font-syne text-xs md:text-sm uppercase tracking-widest opacity-60 mt-2 block">Seg</span>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 px-6 bg-white text-[var(--charcoal)] relative" id="event">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-20">
+<h2 class="font-archivo text-6xl md:text-9xl uppercase leading-none tracking-tighter">THE<br/>PLAN</h2>
+<div class="font-syne text-lg max-w-sm mt-8 md:mt-0">
+<p class="mb-4">Una noche diseñada para el caos elegante y la celebración pura. Seguí el ritmo del evento.</p>
+<a class="inline-flex items-center gap-2 font-bold text-[var(--neon-pink)] border-b-2 border-[var(--neon-pink)]" href="https://maps.google.com/?q=Corrientes+1234,Cordoba">
+                        VER UBICACIÓN <span class="material-symbols-outlined">north_east</span>
+</a>
+</div>
+</div>
+<div class="space-y-12">
+<div class="flex flex-col md:flex-row md:items-center border-t border-[var(--charcoal)] pt-8 group">
+<span class="font-archivo text-4xl md:text-6xl text-[var(--neon-pink)] w-48">21:00</span>
+<div class="flex-1">
+<h3 class="font-archivo text-3xl md:text-5xl uppercase">Recepción de Gala</h3>
+<p class="font-sy-bold opacity-60">Cócteles de bienvenida y alfombra rosa.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center border-t border-[var(--charcoal)] pt-8 group">
+<span class="font-archivo text-4xl md:text-6xl text-[var(--neon-pink)] w-48">22:30</span>
+<div class="flex-1">
+<h3 class="font-archivo text-3xl md:text-5xl uppercase">Cena Editorial</h3>
+<p class="font-sy-bold opacity-60">Experiencia gastronómica de tres pasos.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center border-t border-[var(--charcoal)] pt-8 group">
+<span class="font-archivo text-4xl md:text-6xl text-[var(--neon-pink)] w-48">01:00</span>
+<div class="flex-1">
+<h3 class="font-archivo text-3xl md:text-5xl uppercase">After Party</h3>
+<p class="font-sy-bold opacity-60">DJ Set &amp; Neon Lights.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-[var(--neon-pink)] text-white overflow-hidden relative" id="playlist">
+<div class="flex overflow-hidden -rotate-3 bg-black py-4 absolute top-10 left-0 right-0">
+<div class="animate-marquee font-archivo text-4xl uppercase">
+<span class="marquee-track px-4">SOUVENIR SONORO — SPOTIFY LIST — SOUVENIR SONORO — SPOTIFY LIST — SOUVENIR SONORO — SPOTIFY LIST — </span>
+<span class="marquee-track px-4" aria-hidden="true">SOUVENIR SONORO — SPOTIFY LIST — SOUVENIR SONORO — SPOTIFY LIST — SOUVENIR SONORO — SPOTIFY LIST — </span>
+</div>
+</div>
+<div class="max-w-5xl mx-auto px-6 relative z-10 pt-20">
+<div class="bg-[var(--charcoal)] p-12 md:p-20 flex flex-col md:flex-row gap-12 items-center transform rotate-1">
+<div class="w-64 h-64 bg-white shrink-0 shadow-[20px_20px_0px_rgba(255,255,255,0.2)] flex items-center justify-center">
+<span class="material-symbols-outlined text-[var(--charcoal)] text-9xl">album</span>
+</div>
+<div>
+<h2 class="font-archivo text-5xl md:text-7xl leading-none mb-6">ARMÁ EL<br/>PLAYLIST</h2>
+<p class="font-syne text-xl mb-8 opacity-80">Elegí las canciones que no pueden faltar en la pista de baile. Camila las revisará personalmente.</p>
+<a class="inline-block bg-white text-[var(--charcoal)] font-archivo px-10 py-5 hover:bg-[var(--neon-pink)] hover:text-white transition-all transform hover:-translate-y-1" href="https://spotify.com">
+                        AÑADIR CANCIONES
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<section class="chrome-bg py-32 px-6 min-h-screen overflow-hidden relative" id="gallery">
+<div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" style="background-image: url('images/gallery-bg.jpg');"></div>
+<h2 class="font-archivo text-[15vw] text-outline opacity-30 text-center sticky top-20 pointer-events-none">GALLERY</h2>
+<div class="relative h-[2800px] max-w-7xl mx-auto">
+<div class="absolute top-0 left-[5%] w-[30%] rotate-3 shadow-2xl floating-img">
+<img class="w-full grayscale border-4 border-white" src="images/gallery-1.jpg"/>
+</div>
+<div class="absolute top-[10%] right-[8%] w-[32%] -rotate-2 shadow-2xl floating-img">
+<img class="w-full border-4 border-white" src="images/gallery-2.jpg"/>
+</div>
+<div class="absolute top-[22%] left-[25%] w-[28%] rotate-2 shadow-2xl floating-img">
+<img class="w-full grayscale border-4 border-white" src="images/gallery-3.jpg"/>
+</div>
+<div class="absolute top-[35%] left-[3%] w-[25%] -rotate-4 shadow-2xl floating-img">
+<img class="w-full border-4 border-white" src="images/gallery-4.jpg"/>
+</div>
+<div class="absolute top-[44%] right-[12%] w-[35%] rotate-1 shadow-2xl floating-img">
+<img class="w-full grayscale border-4 border-white" src="images/gallery-5.jpg"/>
+</div>
+<div class="absolute top-[60%] left-[15%] w-[30%] -rotate-3 shadow-2xl floating-img">
+<img class="w-full border-4 border-white" src="images/gallery-6.jpg"/>
+</div>
+<div class="absolute top-[72%] right-[5%] w-[28%] rotate-6 shadow-2xl floating-img">
+<img class="w-full grayscale border-4 border-white" src="images/gallery-7.jpg"/>
+</div>
+<div class="absolute top-[85%] left-[20%] w-[35%] -rotate-2 shadow-2xl floating-img">
+<img class="w-full border-4 border-white" src="images/gallery-8.jpg"/>
+</div>
+</div>
+</section>
+<footer class="bg-[var(--charcoal)] py-32 px-6" id="contact">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20">
+<div>
+<h2 class="font-archivo text-6xl md:text-8xl mb-12 leading-none uppercase">KEEP IN<br/><span class="text-[var(--neon-pink)]">TOUCH</span></h2>
+<div class="space-y-6 font-syne text-xl">
+<p class="flex items-center gap-4"><span class="material-symbols-outlined text-[var(--neon-pink)]">call</span> +54 9 351 5640023</p>
+<p class="flex items-center gap-4"><span class="material-symbols-outlined text-[var(--neon-pink)]">mail</span> silene.tulian@gmail.com</p>
+<p class="flex items-center gap-4"><span class="material-symbols-outlined text-[var(--neon-pink)]">location_on</span> Corrientes 1234, Córdoba</p>
+</div>
+</div>
+<div class="flex flex-col justify-between">
+<div class="grid grid-cols-3 gap-4">
+<a class="group border border-white/20 aspect-square flex flex-col items-center justify-center gap-2 hover:bg-[var(--neon-pink)] hover:border-[var(--neon-pink)] transition-all" href="https://instagram.com/cumple15" aria-label="Instagram">
+<svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+<span class="font-archivo text-[10px] uppercase tracking-widest">Instagram</span>
+</a>
+<a class="group border border-white/20 aspect-square flex flex-col items-center justify-center gap-2 hover:bg-[var(--neon-pink)] hover:border-[var(--neon-pink)] transition-all" href="https://facebook.com/cumple15" aria-label="Facebook">
+<svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.5H16l.5-3.5h-3V6.8c0-1 .3-1.7 1.8-1.7H17V2.1C16.4 2 15.3 2 14.2 2 11.8 2 10 3.5 10 6.4V9H7.5v3.5H10V21h3.5z"/></svg>
+<span class="font-archivo text-[10px] uppercase tracking-widest">Facebook</span>
+</a>
+<a class="group border border-white/20 aspect-square flex flex-col items-center justify-center gap-2 hover:bg-[var(--neon-pink)] hover:border-[var(--neon-pink)] transition-all" href="https://wa.me/543515640023" aria-label="WhatsApp">
+<svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.2-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.5-.9-2-.2-.5-.5-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.7 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3c-.8-1.3-1.2-2.7-1.2-4.2 0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 7.9-8 7.9z"/></svg>
+<span class="font-archivo text-[10px] uppercase tracking-widest">WhatsApp</span>
+</a>
+</div>
+<a class="mt-6 bg-[var(--neon-pink)] text-white flex items-center justify-center gap-3 py-6 font-archivo uppercase tracking-widest hover:bg-white hover:text-[var(--charcoal)] transition-all" href="#rsvp-form" target="_blank" rel="noopener"><!-- TODO: reemplazar por URL del Google Form -->
+<span class="material-symbols-outlined">edit_note</span>
+                    Confirmar Asistencia
+                </a>
+<div class="mt-20 font-syne text-xs opacity-40 uppercase tracking-[0.5em]">
+                    © 2024 Camila Editorial / All Rights Reserved
+                </div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth floating rotation effect based on scroll
+        window.addEventListener('scroll', () => {
+            const items = document.querySelectorAll('.floating-img');
+            const scrolled = window.pageYOffset;
+            items.forEach((item, index) => {
+                const speed = 0.05 + (index * 0.02);
+                const rotation = (scrolled * speed) % 10 - 5;
+                const translateY = (scrolled * speed) * -1;
+                item.style.transform = `translateY(${translateY}px) rotate(${rotation}deg)`;
+            });
+        });
+
+        // Countdown to 19 Aug 2026 at 21:00 AR (UTC-3)
+        const targetDate = new Date('2026-08-19T21:00:00-03:00').getTime();
+        const pad = n => String(n).padStart(2, '0');
+        const cd = {
+            d: document.getElementById('cd-days'),
+            h: document.getElementById('cd-hours'),
+            m: document.getElementById('cd-minutes'),
+            s: document.getElementById('cd-seconds'),
+        };
+        function tick() {
+            const diff = targetDate - Date.now();
+            if (diff <= 0) {
+                cd.d.textContent = '00';
+                cd.h.textContent = '00';
+                cd.m.textContent = '00';
+                cd.s.textContent = '00';
+                return;
+            }
+            cd.d.textContent = pad(Math.floor(diff / 86400000));
+            cd.h.textContent = pad(Math.floor((diff % 86400000) / 3600000));
+            cd.m.textContent = pad(Math.floor((diff % 3600000) / 60000));
+            cd.s.textContent = pad(Math.floor((diff % 60000) / 1000));
+        }
+        tick();
+        setInterval(tick, 1000);
+    </script>
+
+</body></html>
